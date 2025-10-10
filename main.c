@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <math.h>
 
 
 
@@ -34,6 +35,10 @@ int main(void) {
                 printf("Division by zero\n");
                 break;
             }
+        case '^':
+            result = pow(num1, num2);
+            printf("%.2lf\n", result);
+            break;
         default:
             printf("Invalid operator\n");
     }
